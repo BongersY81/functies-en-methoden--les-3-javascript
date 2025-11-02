@@ -74,8 +74,8 @@ const scores3 = [8, 9, 4, 6, 10];
 
 // const grades = [9, 8, 5, 7, 7, 4, 9, 8, 8, 3, 6, 8, 5, 6];
 
-// Ga elk getal in de array langs en tel deze bij elkaar op
-// Deel de som van alle getallen met grades.length om het gemiddelde te krijgen
+// 1 Ga elk getal in de array langs en tel deze bij elkaar op
+// 2 en 3 Deel de som van alle getallen met grades.length om het gemiddelde te krijgen
 
 let sum = 0;
 
