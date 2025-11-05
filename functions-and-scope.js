@@ -174,7 +174,7 @@ function averageGrade(grades) {
     return (average.toFixed(2));
 
 }
-const grades1 =[9, 8, 5, 7, 7 [, 4, 9, 8, 8, 3, 6, 8, 5, 6];
+const grades1 =[9, 8, 5, 7, 7, 4, 9, 8, 8, 3, 6, 8, 5, 6];
 const grades2 = [6, 4, 5];
 const grades3 = [8, 9, 4, 6, 10]
 
